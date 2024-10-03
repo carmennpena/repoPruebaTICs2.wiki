@@ -1,1 +1,1 @@
-Welcome to the repoPruebaTICs2 wiki!
+Bienvenido a repoPruebaTICs2 wiki!
